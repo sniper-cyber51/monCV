@@ -116,3 +116,11 @@ body {
 .cv {
     background-color: #242323;
 }
+
+@media screen and (max-width: 768px) {
+    .conteneur {
+        width: 100%;
+    }
+
+    /* Ajustement pour tablette/mobile */
+}
